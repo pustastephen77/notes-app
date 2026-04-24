@@ -303,5 +303,3 @@ For issues or questions:
 This project is for educational purposes.
 
 ---
-
-**Happy coding! 🚀**
