@@ -1,4 +1,4 @@
-# Firebase Notes App - React Native
+# Notes App - React Native with Firebase-Powered
 
 A complete notes application built with React Native and Expo, integrated with Firebase for authentication, database, and storage. Features include user authentication, CRUD operations, image uploads, dark mode, and user profiles.
 
